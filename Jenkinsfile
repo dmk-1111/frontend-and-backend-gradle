@@ -19,7 +19,7 @@ pipeline {
             steps {
                 echo 'executing gradle...'
                 withGradle() {
-                    bat 'gradlew.bat -v'
+                    bat './gradlew -v'
                 }
             }
         }
