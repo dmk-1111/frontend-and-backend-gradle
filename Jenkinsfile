@@ -10,7 +10,8 @@ pipeline {
             steps {
                 echo 'executing yarn...'
                 nodejs('Node-22.21') {
-                    sh 'yarn install'
+                    bat 'yarn --version'
+                    bat 'yarn install'
                 }
             }
         }
@@ -18,7 +19,7 @@ pipeline {
             steps {
                 echo 'executing gradle...'
                 withGradle() {
-                    sh './gradlew -v'
+                    bat 'gradlew.bat -v'
                 }
             }
         }
